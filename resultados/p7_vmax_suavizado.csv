@@ -1,0 +1,6 @@
+track,role,top_speed_kmh,top_speed_smoothed_kmh,dif_vmax_pct,sprints
+11,home,32.1,23.7,26.2,0.0
+13,away,33.2,27.1,18.3,1.0
+12,away,16.1,15.4,4.3,0.0
+1,home,7.7,7.5,3.3,0.0
+22,away,19.9,19.3,3.2,0.0

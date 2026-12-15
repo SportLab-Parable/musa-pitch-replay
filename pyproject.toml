@@ -13,6 +13,7 @@ authors = [{ name = "Sujar Henry" }]
 dependencies = [
     "imageio-ffmpeg>=0.8.1",
     "kloppy>=3.19.1",
+    "matplotlib>=3.11.2",
     "numpy>=2",
     "pandas>=2.2",
     "pyarrow>=18",

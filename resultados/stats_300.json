@@ -1,0 +1,237 @@
+{
+  "possession_share": {
+    "home": 0.40112620072871813,
+    "away": 0.5988737992712819
+  },
+  "pass_count": {
+    "home": 12,
+    "away": 25
+  },
+  "tracks": {
+    "1": {
+      "role": "home",
+      "distance_m": 183.32452392578125,
+      "top_speed_mps": 3.457207679748535,
+      "mean_speed_mps": 0.6111632585525513,
+      "observed_frames": 7500,
+      "top_speed_smoothed_mps": 3.206292401308382,
+      "sprints": 0
+    },
+    "2": {
+      "role": "home",
+      "distance_m": 628.23046875,
+      "top_speed_mps": 6.050383567810059,
+      "mean_speed_mps": 2.0943808555603027,
+      "observed_frames": 7500,
+      "top_speed_smoothed_mps": 5.95532549433651,
+      "sprints": 0
+    },
+    "3": {
+      "role": "home",
+      "distance_m": 564.7943725585938,
+      "top_speed_mps": 8.08459186553955,
+      "mean_speed_mps": 1.8828989267349243,
+      "observed_frames": 7500,
+      "top_speed_smoothed_mps": 6.090926889854162,
+      "sprints": 0
+    },
+    "4": {
+      "role": "home",
+      "distance_m": 586.068115234375,
+      "top_speed_mps": 10.391668319702148,
+      "mean_speed_mps": 1.954081416130066,
+      "observed_frames": 7500,
+      "top_speed_smoothed_mps": 8.14107622717086,
+      "sprints": 2
+    },
+    "5": {
+      "role": "home",
+      "distance_m": 648.9884033203125,
+      "top_speed_mps": 8.449023246765137,
+      "mean_speed_mps": 2.1635830402374268,
+      "observed_frames": 7500,
+      "top_speed_smoothed_mps": 7.921504914283867,
+      "sprints": 2
+    },
+    "6": {
+      "role": "home",
+      "distance_m": 668.778564453125,
+      "top_speed_mps": 7.614046096801758,
+      "mean_speed_mps": 2.2295591831207275,
+      "observed_frames": 7500,
+      "top_speed_smoothed_mps": 7.545942786389592,
+      "sprints": 3
+    },
+    "7": {
+      "role": "home",
+      "distance_m": 627.9354858398438,
+      "top_speed_mps": 6.771013259887695,
+      "mean_speed_mps": 2.093397378921509,
+      "observed_frames": 7500,
+      "top_speed_smoothed_mps": 6.534015635834278,
+      "sprints": 0
+    },
+    "8": {
+      "role": "home",
+      "distance_m": 728.3733520507812,
+      "top_speed_mps": 10.08113956451416,
+      "mean_speed_mps": 2.4282352924346924,
+      "observed_frames": 7500,
+      "top_speed_smoothed_mps": 6.985688666689051,
+      "sprints": 0
+    },
+    "9": {
+      "role": "home",
+      "distance_m": 680.13427734375,
+      "top_speed_mps": 9.997013092041016,
+      "mean_speed_mps": 2.2674167156219482,
+      "observed_frames": 7500,
+      "top_speed_smoothed_mps": 8.747089656182656,
+      "sprints": 2
+    },
+    "10": {
+      "role": "home",
+      "distance_m": 598.4136352539062,
+      "top_speed_mps": 11.98806095123291,
+      "mean_speed_mps": 2.0016512870788574,
+      "observed_frames": 7500,
+      "top_speed_smoothed_mps": 10.070633782383535,
+      "sprints": 0
+    },
+    "11": {
+      "role": "home",
+      "distance_m": 622.7827758789062,
+      "top_speed_mps": 11.976388931274414,
+      "mean_speed_mps": 2.0806586742401123,
+      "observed_frames": 7500,
+      "top_speed_smoothed_mps": 11.78095467570129,
+      "sprints": 1
+    },
+    "12": {
+      "role": "away",
+      "distance_m": 308.7193298339844,
+      "top_speed_mps": 4.475180625915527,
+      "mean_speed_mps": 1.029201626777649,
+      "observed_frames": 7500,
+      "top_speed_smoothed_mps": 4.2836097158885,
+      "sprints": 0
+    },
+    "13": {
+      "role": "away",
+      "distance_m": 578.5159912109375,
+      "top_speed_mps": 9.220073699951172,
+      "mean_speed_mps": 1.928643822669983,
+      "observed_frames": 7500,
+      "top_speed_smoothed_mps": 7.533725081028204,
+      "sprints": 1
+    },
+    "14": {
+      "role": "away",
+      "distance_m": 553.9042358398438,
+      "top_speed_mps": 7.4141926765441895,
+      "mean_speed_mps": 1.8465937376022339,
+      "observed_frames": 7500,
+      "top_speed_smoothed_mps": 7.182910596032481,
+      "sprints": 0
+    },
+    "15": {
+      "role": "away",
+      "distance_m": 576.1674194335938,
+      "top_speed_mps": 11.642610549926758,
+      "mean_speed_mps": 1.9210703372955322,
+      "observed_frames": 7500,
+      "top_speed_smoothed_mps": 7.036080425235136,
+      "sprints": 0
+    },
+    "16": {
+      "role": "away",
+      "distance_m": 611.73828125,
+      "top_speed_mps": 7.845794200897217,
+      "mean_speed_mps": 2.0393996238708496,
+      "observed_frames": 7500,
+      "top_speed_smoothed_mps": 7.800433622749041,
+      "sprints": 1
+    },
+    "17": {
+      "role": "away",
+      "distance_m": 652.7066650390625,
+      "top_speed_mps": 7.79339599609375,
+      "mean_speed_mps": 2.1759791374206543,
+      "observed_frames": 7500,
+      "top_speed_smoothed_mps": 6.460608141218822,
+      "sprints": 0
+    },
+    "18": {
+      "role": "away",
+      "distance_m": 608.4510498046875,
+      "top_speed_mps": 7.487062931060791,
+      "mean_speed_mps": 2.0284407138824463,
+      "observed_frames": 7500,
+      "top_speed_smoothed_mps": 7.431413381263889,
+      "sprints": 2
+    },
+    "19": {
+      "role": "away",
+      "distance_m": 666.9816284179688,
+      "top_speed_mps": 7.728278636932373,
+      "mean_speed_mps": 2.2235686779022217,
+      "observed_frames": 7500,
+      "top_speed_smoothed_mps": 7.639168496279745,
+      "sprints": 1
+    },
+    "20": {
+      "role": "away",
+      "distance_m": 614.3651123046875,
+      "top_speed_mps": 7.089555263519287,
+      "mean_speed_mps": 2.04815673828125,
+      "observed_frames": 7500,
+      "top_speed_smoothed_mps": 7.055334609353363,
+      "sprints": 0
+    },
+    "21": {
+      "role": "away",
+      "distance_m": 596.9912719726562,
+      "top_speed_mps": 7.393908500671387,
+      "mean_speed_mps": 1.9902364015579224,
+      "observed_frames": 7500,
+      "top_speed_smoothed_mps": 7.277702971169243,
+      "sprints": 1
+    },
+    "22": {
+      "role": "away",
+      "distance_m": 605.2505493164062,
+      "top_speed_mps": 8.90841293334961,
+      "mean_speed_mps": 2.017771005630493,
+      "observed_frames": 7500,
+      "top_speed_smoothed_mps": 8.608914475015197,
+      "sprints": 2
+    }
+  },
+  "teams": {
+    "home": {
+      "mean_width_m": 33.38577793591817,
+      "mean_length_m": 42.0656685382843,
+      "mean_area_m2": 904.5312910746256,
+      "mean_line_height_m": 33.15020058749976,
+      "mean_space_share": 0.5255611017740429,
+      "frames_measured": 7500,
+      "line_frames": 7382,
+      "space_frames": 7500
+    },
+    "away": {
+      "mean_width_m": 37.83956888389587,
+      "mean_length_m": 40.46378198038737,
+      "mean_area_m2": 1008.2390440490723,
+      "mean_line_height_m": 25.03962832897693,
+      "mean_space_share": 0.47406054154995325,
+      "frames_measured": 7500,
+      "line_frames": 6292,
+      "space_frames": 7500
+    }
+  },
+  "attack_directions": {
+    "home": 1,
+    "away": -1,
+    "source": "metadata"
+  }
+}

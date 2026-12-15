@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.11"
 resolution-markers = [
     "python_full_version >= '3.14' and sys_platform == 'win32'",
@@ -2262,6 +2262,7 @@ source = { editable = "." }
 dependencies = [
     { name = "imageio-ffmpeg" },
     { name = "kloppy" },
+    { name = "matplotlib" },
     { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
     { name = "numpy", version = "2.5.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "pandas" },
@@ -2288,6 +2289,7 @@ extract = [
 requires-dist = [
     { name = "imageio-ffmpeg", specifier = ">=0.8.1" },
     { name = "kloppy", specifier = ">=3.19.1" },
+    { name = "matplotlib", specifier = ">=3.11.2" },
     { name = "numpy", specifier = ">=2" },
     { name = "opencv-python", marker = "extra == 'extract'", specifier = ">=4.10,<5" },
     { name = "pandas", specifier = ">=2.2" },
